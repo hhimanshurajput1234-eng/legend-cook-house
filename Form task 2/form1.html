@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Form Page</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: linear-gradient(#e7e7e6);
+      padding: 20px
+    }
+
+    .step-circle {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: #0d6efd;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+    }
+
+    .step-circle.inactive {
+      background-color: #bcbcbc;
+      color: #fff;
+    }
+
+    .line {
+      height: 3px;
+      background-color: #ccc;
+      width: 120px;
+    }
+  </style>
+
+</head>
+<body>
+
+<div class="container" style="max-width: 650px;">
+  
+  <h2 class="text-center fw-bold">Let's get you started</h2>
+  <p class="text-center text-dark">Enter the details to get going</p>
+
+  <div class="d-flex justify-content-center align-items-center my-4">
+    <a href="/form.html">
+      <div class="step-circle inactive">1</div></a>
+      <div class="line"></div>
+      <a href="/form2.html">
+      <div class="step-circle">2</div></a>
+      <div class="line"></div>
+      <a href="/form2.html">
+      <div class="step-circle inactive">3</div></a>
+  </div>
+
+    <div class="bg-white p-4 rounded shadow">
+
+    <form>
+
+         <div class="mb-3">
+        <label class="form-label fw-bold">Series Name</label>
+        <select class="form-select">
+          <option>Indian festival</option>
+           <option>Holi</option>
+            <option>Diwali</option>
+             <option>Dussehra</option>
+        </select>
+      </div>
+
+         <div class="mb-3">
+        <label class="form-label fw-bold">Choose a Festival</label>
+
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="festival">
+          <label class="form-check-label">Holi</label>
+        </div>
+
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="festival">
+          <label class="form-check-label">Diwali</label>
+        </div>
+
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="festival">
+          <label class="form-check-label">Dussehra</label>
+        </div>
+      </div>
+
+         <div class="row mb-3">
+        <div class="col-md-6">
+          <label class="form-label fw-bold">Date</label>
+          <input type="date" class="form-control" placeholder="dd-mm-yyyy">
+        </div>
+        <div class="col-md-6">
+          <label class="form-label fw-bold">Time</label>
+          <input type="time" class="form-control">
+        </div>
+      </div>
+
+        <div class="form-check mb-2">
+        <input class="form-check-input" type="checkbox">
+        <label class="form-check-label">Show other workshops in this series</label>
+      </div>
+
+      <div class="form-check mb-3">
+        <input class="form-check-input" type="checkbox">
+        <label class="form-check-label">Show scheduled workshops from other series</label>
+      </div>
+
+      <div class="text-center">
+  <a href="/form2.html" class="btn btn-primary px-5">Next</a>
+</div>
+
+    </form>
+
+  </div>
+
+</div>
+
+</body>
+</html>

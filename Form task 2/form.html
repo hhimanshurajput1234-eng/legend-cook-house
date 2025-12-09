@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap Form</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    body{
+       background-color: rgb(235, 235, 235);
+    }
+    
+    .step-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #63aaf6;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.step-circle.inactive {
+  background: #ccc;
+}
+
+ .line {
+      height: 3px;
+      background-color: #ccc;
+      width: 120px;
+        pointer-events: none; 
+    }
+</style>
+</head>
+<body>
+
+<div class="container mt-5 p-4 bg-white rounded shadow" style="max-width: 800px;">
+
+  <h2 class="text-center">Let's get you started</h2>
+  <p class="text-center mb-4">Enter the details to get going</p>
+
+   <div class="d-flex justify-content-center align-items-center my-4">
+    <a href="/form1.html"  >
+      <div class="step-circle">1</div></a>
+      <div class="line"></div>
+      <a href="/form1.html">
+      <div class="step-circle inactive">2</div></a>
+      <div class="line"></div>
+      <a href="/form2.html">
+      <div class="step-circle inactive">3</div></a>
+  </div>
+
+  <form class="bg-transparent">
+
+    <div class="row g-3">
+
+  <form>
+
+     <div class="row mb-3">
+      <div class="col-md-6">
+        <label class="form-label">First Name*</label>
+        <input type="text" class="form-control" placeholder="Enter your First Name">
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Last Name*</label>
+        <input type="text" class="form-control" placeholder="Enter your Last Name">
+      </div>
+    </div>
+
+      <div class="row mb-3">
+      <div class="col-md-6">
+        <label class="form-label">Mother / Father's First Name*</label>
+        <input type="text" class="form-control" placeholder="Enter First Name">
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Last Name*</label>
+        <input type="text" class="form-control" placeholder="Enter Last Name">
+      </div>
+    </div>
+
+     <div class="row mb-3">
+      <div class="col-md-6">
+        <label class="form-label">Gender*</label>
+        <select class="form-control">
+          <option value="">Select Gender</option>
+          <option>Male</option>
+          <option>Female</option>
+        </select>
+      </div>
+          <div class="col-md-6">
+            <label class="form-label">Date of birth*</label>
+        <input type="date" class="form-control">
+      </div>
+    </div>
+
+     <div class="mb-3">
+      <label class="form-label">Email Address*</label>
+      <input type="email" class="form-control" placeholder="Enter your Email Address">
+    </div>
+
+    <div class="row mb-3">
+      <div class="col-md-6">
+        <label class="form-label">Pin Code*</label>
+        <input type="number" class="form-control" placeholder="Enter Pin Code">
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Country*</label>
+        <select class="form-control">
+          <option>India</option>
+          <option>United States</option>
+          <option>Canada</option>
+          <option>Brazil</option>
+          <option>China</option>
+        </select>
+      </div>
+    </div>
+
+      <div class="row mb-4">
+      <div class="col-md-6">
+        <label class="form-label">Time Zone*</label>
+        <select class="form-control">
+          <option>India Standard Time (GMT+5:30)</option>
+          <option>Washington DC (GMT-5)</option>
+          <option>Ottawa Canada (GMT-5)</option>
+          <option>Brazil (GMT-3)</option>
+          <option>China (GMT+8)</option>
+        </select>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Phone Number (Include Country Code)*</label>
+        <input type="tel" class="form-control" placeholder="+91 XXXXX XXXXX">
+      </div>
+    </div>
+
+<div class="text-center">
+  <a href="form1.html" class="btn btn-primary px-5">Next</a>
+</div>
+
+  </form>
+</div>
+
+</body>
+</html>

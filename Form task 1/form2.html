@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mobile</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: url("https://i.pinimg.com/736x/85/40/15/854015e5610d6200b566f3e2ad2aa581.jpg") no-repeat center center/cover;
+      height: 100vh;
+      margin: 0;
+    }
+    .form-icon {
+      position: absolute;
+      top: 50%;
+      left: 220px;
+      transform: translateY(-40%);
+      color: #fff;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container-fluid vh-100 d-flex justify-content-center align-items-center">
+    <div class="shadow-lg bg-dark rounded-4 overflow-hidden" style="max-width: 650px; width: 300px;">
+      <div class="p-4 text-light">
+        <div class="text-center mb-3">
+          <img src="https://i.pinimg.com/736x/85/40/15/854015e5610d6200b566f3e2ad2aa581.jpg" alt="Artwork" class="img-fluid rounded-3"style="height:120px;width: 400px; object-fit:cover;">
+        </div>
+       <div class="d-flex justify-content-between mb-2">
+          <label class="form-label">Sign Up</label>
+          <a href="/login2.html">
+          <label class="form-label">Login</label></a>
+        </div>
+        <a href="/login2.html">
+        <input type="range" class="form-range mb-3" id="customRange"></a>
+        <form>
+          <div class="mb-3 position-relative">
+            <input type="text" class="form-control bg-secondary text-light border-0 ps-3" placeholder="Name">
+            <i class="fa-solid fa-play form-icon"></i>
+          </div>
+          <div class="mb-3 position-relative">
+            <input type="text" class="form-control bg-secondary text-light border-0 ps-3" placeholder="Login">
+            <i class="fa-solid fa-play form-icon"></i>
+          </div>
+          <div class="mb-3 position-relative">
+            <input type="email" class="form-control bg-secondary text-light border-0 ps-3" placeholder="E-mail">
+            <i class="fa-solid fa-play form-icon"></i>
+          </div>
+          <div class="mb-3 position-relative">
+            <input type="password" class="form-control bg-secondary text-light border-0 ps-3" placeholder="Password">
+            <i class="fa-solid fa-play form-icon"></i>
+          </div>
+                <div class="d-flex align-items-center justify-content-between mb-3">
+            <div class="d-flex align-items-center gap-2">
+              <input class="form-check-input" type="checkbox" id="termsCheck">
+              <label class="form-check-label text-light m-0" for="termsCheck">
+                I agree to the <br> terms & conditions
+              </label>
+            </div>
+            <a href="/login2.html">
+            <button type="button" class="btn" style="background:#fbc4a6; color:white;">Login</button></a>
+          </div>
+
+        </form>
+
+      </div>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
