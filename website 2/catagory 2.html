@@ -4,113 +4,100 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sauces</title>
-
-  <!-- Bootstrap CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
-
-
-   <style>
-    .category-pill {
-      border-radius: 50px;
-      padding: 6px 16px;
-      font-size: 14px;
-      margin-right: 8px;
-      cursor: pointer;
-      background: #f1f1f1;
-    }
-    .category-pill.active {
-      background: #ffd966;
-      font-weight: 600;
-    }
-    
-  </style>
 </head>
-
+<body class="bg-light">
+<div class="container mt-3 mb-5">
+  <a href="navbar 10.html" class="text-decoration-none text-dark">
   <div class="d-flex align-items-center mb-4">
-    <i class="bi bi-arrow-left fs-4 me-3"></i>
-     <div class="ms-auto">
+    <i class="bi bi-list fs-4"></i></a>
+    <div class="ms-auto">
       <i class="bi bi-bell fs-4"></i>
     </div>
   </div>
-          <div class="input-group mb-3">
-      <input type="text" class="form-control" placeholder="Search">
-    </div>
-<body class="bg-light">
 
-<div class="container mt-3 mb-5">
-
-<a href="sauce cart 3.html">
-  <img src="https://i.pinimg.com/736x/11/82/2a/11822a8fdb3881468ef016ba98b5cafc.jpg" class="w-100 rounded-bottom"
-    style="height: 380px; object-fit: cover;"
-    alt="Store"></a>
-    <!-- Category Title -->
-  <h6 class="fw-bold mb-2">Category</h6>
-
-  <!-- Categories Pills -->
-  <div class="d-flex flex-wrap mb-4">
-    <div class="category-pill active">Hot Sauces</div>
-    <div class="category-pill">Chilli Sauces</div>
-    <div class="category-pill">Green Sauces</div>
-    <div class="category-pill">Herb Sauces</div>
+ <div class="container my-3">
+       <div class="input-group">
+          <input type="text" class="form-control" placeholder="Search">
+        </div>
   </div>
+       <div class="container-fluid p-0">
+             <div class="position-relative" 
+                style="background-image: url('https://i.pinimg.com/736x/d4/44/2c/d4442c3d24fc6eea05148a6c7626001b.jpg');
+                background-size: cover; background-position: center; height: 300px;">
+                  <div class="container h-100">
+                     <div class="row h-100 align-items-center">
+                         <div class="col-6 col-sm-6 col-md-6 col-lg-6">
+                              <h2 class="fw-bold">HOT SAUCES</h2>
+                              <p class="mb-1">EXTREMELY SPICY</p>
+                              <a href="sauce cart 3.html" class="btn btn-danger px-4 mt-3">GET NOW</a>
+                           </div>
+                               <div class="col-6 col-sm-6 col-md-6 col-lg-6 text-md-end mt-5 mt-md-0 ml-2">
+                               <img src="amigos-removebg-preview.png"  class="img-fluid"  style="max-height: 260px;">
+                            </div>
+                       </div>
+                    </div>
+                   </div>
+              </div>
 
-  <!-- Products Title -->
-  <h6 class="fw-bold mb-3">Our Products</h6>
-
-  <!-- Products Grid -->
+  <h6 style="font-size: 35px;" class="fw-bold mb-2">Category</h6>
+  <ul class="nav nav-pills mb-4 gap-2">
+    <li style="font-size: 20px;" class="nav-item">
+      <button class="nav-link text-light bg-warning">Hot Sauces</button>
+    </li>
+    <li style="font-size: 20px;" class="nav-item">
+      <button class="nav-link   text-warning">Chilli Sauces</button>
+    </li>
+    <li style="font-size: 20px;" class="nav-item">
+      <button class="nav-link  bs-tertiary-bg-rgb text-warning ">Green Sauces</button>
+    </li>
+    <li style="font-size: 20px;"  class="nav-item">
+      <button class="nav-link text-warning">Herb Sauces</button>
+    </li>
+  </ul>
+   <h6 style="font-size: 35px;" class="fw-bold mb-3">Our Products</h6>
   <div class="row g-3">
-
-    <!-- Product 1 -->
-    <div class="col-6 col-md-4 col-lg-3">
-      <div class="card product-card text-center p-2">
-        <img src="https://i.pinimg.com/1200x/b2/4e/90/b24e90271ad055764aff590a47fe8480.jpg" class="card-img-top mx-auto">
+    <div class="col-12 col-md-4 col-lg-3">
+      <div class="card text-center p-2">
+        <a href="sauce cart 3.html"  class="text-decoration-none text-dark">
+        <img src="https://i.pinimg.com/1200x/b2/4e/90/b24e90271ad055764aff590a47fe8480.jpg" class="card-img-top"></a>
         <div class="card-body p-1">
-          <p class="mb-1">Tabasco Sauces</p>
+         
+          <p style="font-size: 20px; " class="mb-1">Tabasco Sauces</p>
           <strong class="text-danger">$12</strong>
         </div>
       </div>
     </div>
-
-    <!-- Product 2 -->
-    <div class="col-6 col-md-4 col-lg-3">
-      <div class="card product-card text-center p-2">
-        <img src="https://i.pinimg.com/1200x/9f/d6/6d/9fd66d15bb341208b8ddbe0436c0ac9d.jpg" class="card-img-top mx-auto">
+    <div class="col-12 col-md-4 col-lg-3">
+      <div class="card text-center p-2">
+        <img src="https://i.pinimg.com/1200x/9f/d6/6d/9fd66d15bb341208b8ddbe0436c0ac9d.jpg" class="card-img-top">
         <div class="card-body p-1">
-          <p class="mb-1">Hot Sauces</p>
+          <p style="font-size: 20px;" class="mb-1">Hot Sauces</p>
           <strong class="text-danger">$12</strong>
         </div>
       </div>
     </div>
-
-    <!-- Product 3 -->
-    <div class="col-6 col-md-4 col-lg-3">
-      <div class="card product-card text-center p-2">
-        <img src="https://i.pinimg.com/736x/9e/ba/c2/9ebac2feac21177572b96379aac34ec0.jpg" class="card-img-top mx-auto">
+    <div class="col-12 col-md-4 col-lg-3">
+      <div class="card text-center p-2">
+        <img src="https://i.pinimg.com/736x/9e/ba/c2/9ebac2feac21177572b96379aac34ec0.jpg" class="card-img-top">
         <div class="card-body p-1">
-          <p class="mb-1">Heinz Sauces</p>
+          <p style="font-size: 20px;" class="mb-1">Heinz Sauces</p>
           <strong class="text-danger">$12</strong>
         </div>
       </div>
     </div>
-
-    <!-- Product 4 -->
-    <div class="col-6 col-md-4 col-lg-3">
-      <div class="card product-card text-center p-2">
-        <img src="https://i.pinimg.com/1200x/b2/4e/90/b24e90271ad055764aff590a47fe8480.jpg" class="card-img-top mx-auto">
+    <div class="col-12 col-md-4 col-lg-3">
+      <div class="card text-center p-2">
+        <img src="https://i.pinimg.com/1200x/b2/4e/90/b24e90271ad055764aff590a47fe8480.jpg" class="card-img-top">
         <div class="card-body p-1">
-          <p class="mb-1">Tabasco Sauces</p>
+          <p style="font-size: 20px;" class="mb-1">Tabasco Sauces</p>
           <strong class="text-danger">$12</strong>
         </div>
       </div>
     </div>
-
   </div>
-
 </div>
-
-
-<!-- Bootstrap JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
